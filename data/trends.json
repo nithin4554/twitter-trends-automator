@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-11-29",
+    "timestamp": "1:40 PM",
+    "general_trends": [
+      "#YouTuberガチャ",
+      "#GOスト",
+      "Frimpong",
+      "#豊臣兄弟",
+      "#シンデレラ15thPARTY_day2",
+      "#ラミィ超超超超重大告知",
+      "カウコン",
+      "ケンティー",
+      "ラミィちゃん",
+      "ブルナポ",
+      "パワプロ",
+      "Everton",
+      "SANTA FELIX GREWUP WITH VIF",
+      "沙理奈さん",
+      "シンデレラガール"
+    ],
+    "ai_trends": [
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      },
+      {
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+      },
+      {
+        "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "timestamp": "1:27 PM",
     "general_trends": [
@@ -474,44 +512,6 @@
         "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
         "summary": "Bharat Semi says it has secured design wins for its AI-enabled sensor technology with companies including General Atomics.",
         "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "timestamp": "12:09 PM",
-    "general_trends": [
-      "#学マス2_5thアニバーサリー",
-      "#豊臣兄弟",
-      "#ラブライブフェス_Day2",
-      "追加公演",
-      "#フブみこさん",
-      "#松田里奈卒業セレモニー",
-      "デアリングタクト",
-      "東京ドーム",
-      "AO3 IS BACK",
-      "BITEME LINGORM MADEMEDOIT",
-      "オールガンダム検定",
-      "レボライ",
-      "メタモルフォーゼ",
-      "正木くん",
-      "MILKLOVE MUVSICAL HOUSE"
-    ],
-    "ai_trends": [
-      {
-        "title": "Where was Nvidia&#8217;s security team?",
-        "summary": "Nvidia’s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over his relationships, including one with an executive at a company suspected of funneling chips to C...",
-        "url": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/"
-      },
-      {
-        "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-        "summary": "The petition had attracted more than 115,000 signatures as of Saturday afternoon.",
-        "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/"
-      },
-      {
-        "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
-        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-        "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
       }
     ]
   }
