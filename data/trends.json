@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-11-30",
+    "timestamp": "3:58 PM",
+    "general_trends": [
+      "#EBiDANフェス",
+      "エバーグリーン",
+      "#今月描いた絵を晒そう",
+      "#CDTVライブライブ",
+      "#光一シゲSHOWマン",
+      "ピリ辛ゴマだれ",
+      "#Sismo",
+      "ホームドア",
+      "Ekrem İmamoğlu",
+      "Tonalá",
+      "Chiapas",
+      "ぶり3D",
+      "ガチ夢中",
+      "わたしの多動指数",
+      "アカシア"
+    ],
+    "ai_trends": [
+      {
+        "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+        "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+        "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+      },
+      {
+        "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+        "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+        "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+      },
+      {
+        "title": "This startup uses AI to predict building and bridge collapses from space",
+        "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+        "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "timestamp": "1:40 PM",
     "general_trends": [
@@ -474,44 +512,6 @@
         "title": "California state AG sues OpenAI over rogue agent incidents",
         "summary": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident.",
         "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "timestamp": "1:02 PM",
-    "general_trends": [
-      "#CDTVライブライブ",
-      "EBiDANフェス",
-      "#テレビミセス",
-      "#CPSausageTheNewEraOfGoodTaste",
-      "ガチ夢中",
-      "CP SAUSAGE WITH PPPFAMILY",
-      "#まほやく旅友診断",
-      "わたしの旅友",
-      "ダイナマイト利休",
-      "#TheMallBangkapiXรวมพลข่มขลัง",
-      "KHOM KHLANG BUSKING",
-      "サンバラ",
-      "羽野先生",
-      "EST SIDE OF THE STORY",
-      "Concealer"
-    ],
-    "ai_trends": [
-      {
-        "title": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
-        "summary": "Dreamteam has signed up more than 100 customers across 13 countries, with some businesses switching from established CRMs.",
-        "url": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/"
-      },
-      {
-        "title": "Apple launches new app to study how people use AI for health",
-        "summary": "Apple's new app for a study will answer everyday medical questions",
-        "url": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/"
-      },
-      {
-        "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-        "summary": "Bharat Semi says it has secured design wins for its AI-enabled sensor technology with companies including General Atomics.",
-        "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/"
       }
     ]
   }
