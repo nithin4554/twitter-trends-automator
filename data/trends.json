@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-04",
+    "timestamp": "5:27 AM",
+    "general_trends": [
+      "Rams",
+      "Mahomes",
+      "Chiefs",
+      "VIVANT",
+      "#あったかグルメもauPAY",
+      "#IndianNavyDay",
+      "भारतीय नौसेना",
+      "#PurinaONEth",
+      "#LINEマンガレポート2026",
+      "#DISKON10RBSEMUAFILM",
+      "THE CHAPTER OF BINT",
+      "Chris Jones",
+      "あと半日",
+      "Stafford",
+      "BIOSKOPGOPAY"
+    ],
+    "ai_trends": [
+      {
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      },
+      {
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+      },
+      {
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "timestamp": "4:07 AM",
     "general_trends": [
@@ -474,44 +512,6 @@
         "title": "Meta&#8217;s new Muse Charm device may cost $300",
         "summary": "Meta hasn't denied the reporting from The Information, saying only that it will \"have more to share soon\" about its upcoming AI wearable.",
         "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "timestamp": "1:44 PM",
-    "general_trends": [
-      "平和宣言",
-      "#RalphLaurenSGxNamping",
-      "NAMPING AT RL HOLIDAY",
-      "#DUOONEXFreenBecky",
-      "#OrmxBvlgariatSiamParagon",
-      "DUOONE FINAL MATCH",
-      "#素のまんま",
-      "#ファミ通GTA6プレゼント",
-      "SOON YOU ARE MINE",
-      "ウィクロス",
-      "POND PERMPOON x TSUBAKI",
-      "PERTH SANTA WITH LINE MAN LIVE",
-      "念の強さ",
-      "WIXOSS",
-      "米中ロ首脳"
-    ],
-    "ai_trends": [
-      {
-        "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-        "summary": "Microsoft CEO Satya Nadella explained why he offered buyouts to 60,000 of his employees in October, essentially urging them to voluntarily quit, rather than reducing the workforce via another massi...",
-        "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/"
-      },
-      {
-        "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is &#8216;unpatchable&#8217;",
-        "summary": "The Microsoft CEO downplayed the recent Outlook outage while noting that AI was causing both opportunities and new challenges for securing much of the connected world.",
-        "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/"
-      },
-      {
-        "title": "Elon Musk says ousting Jensen Huang is like &#8216;kicking Michael Jordan off your team&#8217;",
-        "summary": "“I don’t think [Huang is] disloyal to the United States,\" Musk said.",
-        "url": "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team/"
       }
     ]
   }
