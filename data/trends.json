@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-06",
+    "timestamp": "1:50 PM",
+    "general_trends": [
+      "#GOスト",
+      "#豊臣兄弟",
+      "#WilliamEstConcertD2",
+      "#ニノなのに",
+      "BBS SHEA",
+      "#TheMallNgamwongwanXDOMIIA",
+      "WILLIAMEST REIGN TOGETHER",
+      "BBS RACE",
+      "BBS BELA",
+      "BBS RAHEEL",
+      "スノプリ",
+      "turkcell",
+      "BBS LORELAINE",
+      "おつホロ研究",
+      "WAIT FOR ME ONLY ME"
+    ],
+    "ai_trends": [
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      },
+      {
+        "title": "Jensen Huang does not recall",
+        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "timestamp": "1:38 PM",
     "general_trends": [
@@ -474,44 +512,6 @@
         "title": "Here are the top AI agents that can live in your text messages",
         "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
         "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-21",
-    "timestamp": "12:54 PM",
-    "general_trends": [
-      "#BoycottPBB",
-      "#CANCELPBB",
-      "#PBBCollab3SecondEviction",
-      "エバース",
-      "#ドッキリGP",
-      "#Number_i_RIJF",
-      "ワイルドカード",
-      "ヒーロー名",
-      "ケーちゃん",
-      "ダブルヒガシ",
-      "JANJINGJING MAGIC WORLD",
-      "PNB 1ST FANMEET IN MACAU",
-      "USMILE X ORM KORNNAPHAT",
-      "ちゃんぴおんず",
-      "ジェシカ"
-    ],
-    "ai_trends": [
-      {
-        "title": "Daniel Ek backs AI researcher&#8217;s fusion power startup. Here&#8217;s what they&#8217;re building.",
-        "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-        "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/"
-      },
-      {
-        "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-        "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-        "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/"
-      },
-      {
-        "title": "Chips can survive the space environment — can their financing?",
-        "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-        "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/"
       }
     ]
   }
