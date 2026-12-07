@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-07",
+    "timestamp": "3:59 PM",
+    "general_trends": [
+      "#南田南弁護士は天才肌",
+      "#WilliamEstConcertD3",
+      "WILLIAMEST LEGENDARY",
+      "#Duolingo365",
+      "#세계훈끼의날",
+      "#GunshotSeriesEP3",
+      "Pearl Harbor",
+      "OUR LOVE ORBITS SUNGHOON",
+      "DEXX AT THE MALL HAPPINESS HQ",
+      "グラブル",
+      "不正アクセス",
+      "JEOLEE SEVEN BILLION VIEWS",
+      "キスシーン",
+      "차단할 확률",
+      "愛菜ちゃん"
+    ],
+    "ai_trends": [
+      {
+        "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+        "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+      },
+      {
+        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+        "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+      },
+      {
+        "title": "Cohere updates its open-source transcription model, launches a nano version",
+        "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+        "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "timestamp": "1:50 PM",
     "general_trends": [
@@ -474,44 +512,6 @@
         "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
         "summary": "The stunning reversal was supported by senior officials in the U.S. government.",
         "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "timestamp": "12:46 PM",
-    "general_trends": [
-      "#豊臣兄弟",
-      "#TLE1stDebut",
-      "夫婦の日",
-      "#MILESixTONES生配信",
-      "#LENAMIUBDParty",
-      "CC優勝",
-      "#TLE_mtm",
-      "ヒーロー名",
-      "k4senさん",
-      "PHUWIN WITH INFINITY",
-      "RAK NA JANJINGJING",
-      "池ちゃん",
-      "PERTH WITH OLAY IN CHIANG MAI",
-      "エルデナリ",
-      "希望の唄"
-    ],
-    "ai_trends": [
-      {
-        "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-        "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-        "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/"
-      },
-      {
-        "title": "A tale of two Nvidias",
-        "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-        "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/"
-      },
-      {
-        "title": "Here are the top AI agents that can live in your text messages",
-        "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-        "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/"
       }
     ]
   }
