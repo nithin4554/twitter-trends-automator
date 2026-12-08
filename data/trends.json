@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-08",
+    "timestamp": "3:47 PM",
+    "general_trends": [
+      "#سلام_يا_ادنوك",
+      "#恋とき",
+      "#いろはの恋は時代をかける",
+      "CLANNAD",
+      "JEOLEE XMAS BALLPOSAL",
+      "#超巡アニメ",
+      "梨木先生",
+      "阿久津先生",
+      "Angel Beats",
+      "#ماراثون_ادنوك_ابوظبي",
+      "麻枝さん",
+      "真島先生",
+      "Demokratie",
+      "左門くん",
+      "Hoseok"
+    ],
+    "ai_trends": [
+      {
+        "title": "Roblox brings its AI game creation tool Build to the US",
+        "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+        "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+      },
+      {
+        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+        "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+        "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+      },
+      {
+        "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+        "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on ...",
+        "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "timestamp": "3:59 PM",
     "general_trends": [
@@ -474,44 +512,6 @@
         "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
         "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
         "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "timestamp": "3:10 PM",
-    "general_trends": [
-      "#AvengersDoomsday",
-      "#光一シゲSHOWマン",
-      "X-Men",
-      "革ジャン復帰",
-      "#あなたの年齢を当てます",
-      "#KEPIGAME",
-      "#テレビミセス",
-      "しゃべくり",
-      "Steve Rogers",
-      "Jensen Huang as CEO",
-      "私の語彙力",
-      "フアン氏",
-      "Peggy",
-      "エヌビディアCEO",
-      "Cyclops"
-    ],
-    "ai_trends": [
-      {
-        "title": "Trump endorses Jensen Huang&#8217;s return to Nvidia, says US has no evidence of wrongdoing",
-        "summary": "The president cited the U.S. Attorney General in defending Huang's return, while urging Nvidia to continue its export-control investigation.",
-        "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/"
-      },
-      {
-        "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-        "summary": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.",
-        "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
-      },
-      {
-        "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-        "summary": "The stunning reversal was supported by senior officials in the U.S. government.",
-        "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/"
       }
     ]
   }
