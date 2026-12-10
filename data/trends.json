@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-10",
+    "timestamp": "8:00 PM",
+    "general_trends": [
+      "#FoolInLoveEP19",
+      "Rubio",
+      "#EsnafıDeğilFaiziSilin",
+      "I Don&#x27;t Get It",
+      "#好きシチュまとメーカー",
+      "Eamonn Holmes",
+      "#JO1結成7周年おめでとう",
+      "#HAPPYJO1DAY",
+      "Derechos Humanos",
+      "the game awards",
+      "ELVISH X GODLIKE",
+      "Sam Johnstone",
+      "ランダムチャット",
+      "Netanyahu",
+      "MAIN CHARACTER SCOUT OP"
+    ],
+    "ai_trends": [
+      {
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      },
+      {
+        "title": "Instinct brings its AI agent to Google Messages with RCS support",
+        "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+      },
+      {
+        "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+        "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+        "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "timestamp": "6:15 PM",
     "general_trends": [
@@ -474,44 +512,6 @@
         "title": "Jensen Huang broke Nvidia&#8217;s code of conduct, and his employees may not forget it",
         "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
         "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "timestamp": "2:48 PM",
-    "general_trends": [
-      "#ポリティカルパン",
-      "#水曜日のダウンタウン",
-      "WILLIAMEST WESLEY YIPENG",
-      "#OrmAtBvlgariVN",
-      "#あわてんぼうのACEesとクリパ",
-      "ORM BVLGARI HANOI OPENING",
-      "#SHEEPxTFORAINYDAY",
-      "SHEEP RAINY DAY TleFirstone",
-      "GARNIER GLOW WITH TEE JUMMO",
-      "漂流教室",
-      "メルブラ",
-      "ドラゴン桜",
-      "Happy Thanksgiving Eve",
-      "SKYNANI EAT BONCHON LIVE",
-      "玉矢総理"
-    ],
-    "ai_trends": [
-      {
-        "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-        "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-        "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
-      },
-      {
-        "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-        "summary": "Huang still faces questions from Congress and his own board about his romantic relationship with an alleged chip smuggler.",
-        "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/"
-      },
-      {
-        "title": "Yale&#8217;s Sonnenfeld: Nvidia is a &#8216;detriment&#8217; to US industrial might — not a champion",
-        "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors t...",
-        "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/"
       }
     ]
   }
