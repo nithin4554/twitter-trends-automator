@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-11",
+    "timestamp": "9:14 PM",
+    "general_trends": [
+      "#الاتحاد_الاهلي",
+      "Astra",
+      "الهلال",
+      "punch",
+      "#Sanremo77",
+      "#TaşacakBuDeniz",
+      "انزاغي",
+      "#Sanremo2027",
+      "#روتانا_سبورت_مع_وليد",
+      "MF DOOM",
+      "Gotye",
+      "فارس عابدي",
+      "ميندي",
+      "Pooja",
+      "Doechii"
+    ],
+    "ai_trends": [
+      {
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      },
+      {
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      },
+      {
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most so...",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "timestamp": "8:00 PM",
     "general_trends": [
@@ -474,44 +512,6 @@
         "title": "S&#038;P considers Nvidia credit downgrade over governance and &#8216;key man&#8217; risks",
         "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
         "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "timestamp": "2:13 PM",
-    "general_trends": [
-      "Happy Thanksgiving",
-      "#ゴールデンラヴィット",
-      "#FoolInLoveEP15",
-      "SO MUCH FOR LOVE",
-      "#OneDxJimmySeaAvocean",
-      "#あなたを沼らせたAぇLIVE",
-      "#BabyBrightXPerthSanta",
-      "PERTHSANTA BBB GLOW MOMENT",
-      "JSCEAN ONEDERFUL FAMILY",
-      "🟥🟥ランダムマスターデッキ",
-      "Jackpot",
-      "風呂の日",
-      "SB19 BISA SA MASA",
-      "Cevdet Yılmaz",
-      "Savior Sant Rampal Ji"
-    ],
-    "ai_trends": [
-      {
-        "title": "S&#038;P considers Nvidia credit downgrade over governance and &#8216;key man&#8217; risks",
-        "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-        "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-      },
-      {
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-        "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
-      },
-      {
-        "title": "Jensen Huang broke Nvidia&#8217;s code of conduct, and his employees may not forget it",
-        "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-        "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/"
       }
     ]
   }
