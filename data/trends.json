@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-13",
+    "timestamp": "7:22 PM",
+    "general_trends": [
+      "#FBvTS",
+      "Fenerbahçe",
+      "Lee Majors",
+      "Greenwood",
+      "#FoolInLoveFinalEP",
+      "Vedat",
+      "LOVE YOU MORE THAN THING",
+      "Trabzon",
+      "zay flowers",
+      "Nicolas Jackson",
+      "Kante",
+      "Jamo",
+      "Penalti",
+      "Alysson",
+      "Skriniar"
+    ],
+    "ai_trends": [
+      {
+        "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
+        "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+      },
+      {
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      },
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "timestamp": "7:57 PM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
         "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
         "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "timestamp": "1:27 PM",
-    "general_trends": [
-      "#ベストアーティスト2026",
-      "#GMMTVStarlympics2026",
-      "#ザッツすぎて滅",
-      "シャッフルメドレー",
-      "#timelesz_ほんことTV初披露",
-      "#Ni_BUGSLIFE",
-      "接待WISH",
-      "JUMP",
-      "ハニカミ",
-      "ひとりぼっちのハブラシ",
-      "キテレツ",
-      "KNP WITH REGALOS",
-      "JEOLEE OR NO ONE",
-      "PERTHSANTA DOMIIA FAMIGNITE",
-      "スピッツ"
-    ],
-    "ai_trends": [
-      {
-        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-        "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-      },
-      {
-        "title": "Grand Theft Auto VI proves why efficiency isn&#8217;t a virtue",
-        "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
-      },
-      {
-        "title": "S&#038;P considers Nvidia credit downgrade over governance and &#8216;key man&#8217; risks",
-        "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-        "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
       }
     ]
   }
