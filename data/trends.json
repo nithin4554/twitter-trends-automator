@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-14",
+    "timestamp": "9:24 PM",
+    "general_trends": [
+      "Recep Tayyip Erdoğan",
+      "Skydive",
+      "Hull",
+      "#GFKvBJK",
+      "#HIRSIZsoyduKamuSustu",
+      "Kinsky",
+      "#تحدي_1_بالميه",
+      "Rıdvan",
+      "Kudüs",
+      "PUBG Mobile",
+      "Tottenham",
+      "#UzakŞehir",
+      "#HULTOT",
+      "MaviElma ÖzürDile",
+      "Tosin"
+    ],
+    "ai_trends": [
+      {
+        "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+        "summary": "Perplexity's pivot to enterprise AI is working.",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+      },
+      {
+        "title": "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
+        "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+      },
+      {
+        "title": "Apple says Siri Recap and Live Rewind won&#8217;t ship with its latest software update",
+        "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "timestamp": "7:22 PM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "This startup uses AI to predict building and bridge collapses from space",
         "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
         "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "timestamp": "1:40 PM",
-    "general_trends": [
-      "#YouTuberガチャ",
-      "#GOスト",
-      "Frimpong",
-      "#豊臣兄弟",
-      "#シンデレラ15thPARTY_day2",
-      "#ラミィ超超超超重大告知",
-      "カウコン",
-      "ケンティー",
-      "ラミィちゃん",
-      "ブルナポ",
-      "パワプロ",
-      "Everton",
-      "SANTA FELIX GREWUP WITH VIF",
-      "沙理奈さん",
-      "シンデレラガール"
-    ],
-    "ai_trends": [
-      {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-      },
-      {
-        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-      },
-      {
-        "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
-        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
       }
     ]
   }
