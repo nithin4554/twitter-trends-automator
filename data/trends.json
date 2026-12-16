@@ -1,39 +1,39 @@
 [
   {
     "date": "2026-12-16",
-    "timestamp": "12:38 AM",
+    "timestamp": "3:33 PM",
     "general_trends": [
-      "Alex Pretti",
-      "#ウエルシアからのクリスマス",
-      "#第2弾オニオングラタン風グラコロ発売",
-      "りくりゅう",
-      "Aslan",
-      "Cancelo",
-      "#CorridaDasBlogueiras",
-      "#قمه_العشرين_في_السعوديه_2030",
-      "Rotten Tomatoes",
-      "NCAA",
-      "RASHEA UNANG pHIRITo",
-      "zaragoza",
-      "#GHVIPLímite1",
-      "Jesús Ochoa",
-      "MAGANDANG UHmaga SHEA"
+      "#ポリティカルパン",
+      "名探偵津田",
+      "#水曜日のダウンタウン",
+      "#AぇヤンタンMBS水曜祭",
+      "ニッポニア",
+      "#櫻坂46_BACKSLIVE_DAY2",
+      "#myBESTpixiv2026",
+      "BAWAL NOISY WED JEOLEE",
+      "Recep Tayyip Erdoğan",
+      "NATHLEE FUDGEE GENG",
+      "Watch Sa News YtChannel",
+      "薫ちゃん",
+      "神戸くん",
+      "右京さん",
+      "夏目さん"
     ],
     "ai_trends": [
+      {
+        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+      },
+      {
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "summary": "Muse app will be available only on iOS in India at launch",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+      },
       {
         "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
         "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
         "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-      },
-      {
-        "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-        "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-      },
-      {
-        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-        "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
       }
     ]
   },
