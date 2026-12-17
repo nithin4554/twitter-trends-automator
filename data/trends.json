@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-17",
+    "timestamp": "11:10 AM",
+    "general_trends": [
+      "#ConvictSaraDuterte",
+      "#クリスマスは五つ子とモンスト",
+      "#TeachMeMV",
+      "Philippines",
+      "大学アキネーター",
+      "#STARスター",
+      "#BurberryBeautyxPerth",
+      "Burhanettin Duran",
+      "自分の大学",
+      "PERTH X BURBERRY WINTER",
+      "当選確率UP",
+      "Mark Villar",
+      "AIの判定",
+      "Thank You Lord",
+      "Pilipino"
+    ],
+    "ai_trends": [
+      {
+        "title": "How Higgsfield built a fast-growing business around AI video",
+        "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+        "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+      },
+      {
+        "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+      },
+      {
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ abil...",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "timestamp": "3:33 PM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
         "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
         "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "timestamp": "10:58 PM",
-    "general_trends": [
-      "Michael Caine",
-      "Schumer",
-      "Alfred",
-      "christmas",
-      "#الاستغفار_يفرج_لك_الهموم",
-      "#itfc",
-      "Xokas",
-      "kirby",
-      "#HerFonaAnaPara",
-      "#FCBBSC",
-      "#belve",
-      "Neymar",
-      "Nintendo",
-      "Coventry",
-      "Ergo"
-    ],
-    "ai_trends": [
-      {
-        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-        "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-        "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
-      },
-      {
-        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-        "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-        "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
-      },
-      {
-        "title": "There&#8217;s a lot of open-source robotics data all of a sudden",
-        "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-        "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
       }
     ]
   }
