@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-18",
+    "timestamp": "10:43 AM",
+    "general_trends": [
+      "#AskSRK",
+      "#それスノ",
+      "メドレー",
+      "#金曜日のごほうびにザ・クレープ",
+      "ドゥームズデイ",
+      "シンクロニシティ",
+      "#KingAdvance",
+      "#NHK紅白",
+      "カウコン",
+      "Hayırlı Cumalar",
+      "CHARLOTTE AT APEX BEAUTY",
+      "でこぼこライフ",
+      "マイオンリー",
+      "原則補償",
+      "開催中のガチャ"
+    ],
+    "ai_trends": [
+      {
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      },
+      {
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+      },
+      {
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "timestamp": "11:10 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
         "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
         "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "timestamp": "4:07 AM",
-    "general_trends": [
-      "Botafogo",
-      "#冬もちいかわとワクワクしよっ",
-      "Cruzeiro",
-      "Gremio",
-      "Renato",
-      "#AEWDynamite",
-      "#ファミマの鶏つくね串当たる",
-      "#プレイステーションの日",
-      "恐怖新聞",
-      "Danilo",
-      "Cebolinha",
-      "Spotify",
-      "#BTS_WORLDTOUR__BANGKOK",
-      "Morelos",
-      "エグゼイド"
-    ],
-    "ai_trends": [
-      {
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-      },
-      {
-        "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;",
-        "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-      },
-      {
-        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-        "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
       }
     ]
   }
