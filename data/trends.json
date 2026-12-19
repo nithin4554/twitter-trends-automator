@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-19",
+    "timestamp": "10:14 AM",
+    "general_trends": [
+      "#乃木坂大感謝祭2026",
+      "#にじきみ_Iris",
+      "#名字当てます",
+      "あなたの名字",
+      "#あなたの身長を当てます",
+      "#IWillAlwaysSaveYouEP1",
+      "ヒロアカ映画",
+      "JUNIORMARK STILL SUNNYMOON",
+      "ジャンフェス",
+      "Naruto",
+      "PHUWIN WITH ISUZU",
+      "ボイスドラマ",
+      "ブルアカらいぶ",
+      "HONG KONG LOVES LENAMIU",
+      "まほステ"
+    ],
+    "ai_trends": [
+      {
+        "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+      },
+      {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      },
+      {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI m...",
+        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "timestamp": "10:43 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
         "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
         "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "timestamp": "5:27 AM",
-    "general_trends": [
-      "Rams",
-      "Mahomes",
-      "Chiefs",
-      "VIVANT",
-      "#あったかグルメもauPAY",
-      "#IndianNavyDay",
-      "भारतीय नौसेना",
-      "#PurinaONEth",
-      "#LINEマンガレポート2026",
-      "#DISKON10RBSEMUAFILM",
-      "THE CHAPTER OF BINT",
-      "Chris Jones",
-      "あと半日",
-      "Stafford",
-      "BIOSKOPGOPAY"
-    ],
-    "ai_trends": [
-      {
-        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-        "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
-      },
-      {
-        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-        "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-      },
-      {
-        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
       }
     ]
   }
