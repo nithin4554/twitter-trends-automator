@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-20",
+    "timestamp": "10:19 AM",
+    "general_trends": [
+      "ちゃんぴおんず",
+      "ママタルト",
+      "ダブルヒガシ",
+      "#True5GxTeeTeeGraduation",
+      "FOREVER PROUD OF 2TEE",
+      "ドーナツ・ピーナツ",
+      "真空ジェシカ",
+      "オズワルド",
+      "インテイク",
+      "#TeeTeeGraduationCelebration",
+      "少女仮面",
+      "ヤーレンズ",
+      "ケビンス",
+      "#にじきみ_Prism",
+      "ひつじねいり"
+    ],
+    "ai_trends": [
+      {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      },
+      {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      },
+      {
+        "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "timestamp": "10:14 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Jensen Huang does not recall",
         "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
         "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "timestamp": "1:38 PM",
-    "general_trends": [
-      "めちゃイケ",
-      "#WilliamEstConcertD1",
-      "#めちゃめちゃメチャってるッ",
-      "WILLIAMEST ONE REIGN",
-      "#CHELIV",
-      "#俺たちの箱根駅伝",
-      "#_وطن",
-      "Welbeck",
-      "Caicedo",
-      "カイセド",
-      "LINGLING WM AT SIAM CENTER",
-      "岡村さん",
-      "Mikee",
-      "JOONG DUNK JAIDEE IN HONG KONG",
-      "Kerkez"
-    ],
-    "ai_trends": [
-      {
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-      },
-      {
-        "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-      },
-      {
-        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-        "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
       }
     ]
   }
