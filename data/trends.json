@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-21",
+    "timestamp": "12:12 PM",
+    "general_trends": [
+      "#CDTVライブライブ",
+      "#学マス年末どやどや配信",
+      "#スノと少し早いクリスマス",
+      "#ザッツ爆裂パワー",
+      "#ネオユニオン直前番組",
+      "アイドルパワー",
+      "しょっぴー",
+      "鳴潮: 永遠に灯る残り火",
+      "WILLIAMEST WESLEY HEROES",
+      "年間大型新章",
+      "محمد منير",
+      "らくがきマッチ",
+      "チバニャン",
+      "ヴァンピィちゃん",
+      "Kaka"
+    ],
+    "ai_trends": [
+      {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+      },
+      {
+        "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+        "summary": "\"If it replaces human creativity, then there's a problem.\"",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+      },
+      {
+        "title": "US Senate passes new chip export controls",
+        "summary": "The House could take up the bill on Monday.",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "timestamp": "10:19 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Cohere updates its open-source transcription model, launches a nano version",
         "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
         "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "timestamp": "1:50 PM",
-    "general_trends": [
-      "#GOスト",
-      "#豊臣兄弟",
-      "#WilliamEstConcertD2",
-      "#ニノなのに",
-      "BBS SHEA",
-      "#TheMallNgamwongwanXDOMIIA",
-      "WILLIAMEST REIGN TOGETHER",
-      "BBS RACE",
-      "BBS BELA",
-      "BBS RAHEEL",
-      "スノプリ",
-      "turkcell",
-      "BBS LORELAINE",
-      "おつホロ研究",
-      "WAIT FOR ME ONLY ME"
-    ],
-    "ai_trends": [
-      {
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-      },
-      {
-        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-      },
-      {
-        "title": "Jensen Huang does not recall",
-        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
       }
     ]
   }
