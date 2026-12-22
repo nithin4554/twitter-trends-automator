@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-22",
+    "timestamp": "11:57 AM",
+    "general_trends": [
+      "#PixAITsubakiV3",
+      "#少女人形4PL",
+      "ドーリス診断",
+      "#COPTERBANKXBANOBAGI",
+      "#神業チャレンジ",
+      "#kuizy",
+      "JEOLEE SAGWAN TUE PALAWAN",
+      "ピンばあや",
+      "黒の乙女",
+      "LINE MAN LIVE x DEWTEE",
+      "LINE MAN x DEWTEE",
+      "同卓のサポート",
+      "体内の花の色",
+      "交渉系HO",
+      "青の乙女"
+    ],
+    "ai_trends": [
+      {
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      },
+      {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      },
+      {
+        "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "timestamp": "12:12 PM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
         "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on ...",
         "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "timestamp": "3:59 PM",
-    "general_trends": [
-      "#南田南弁護士は天才肌",
-      "#WilliamEstConcertD3",
-      "WILLIAMEST LEGENDARY",
-      "#Duolingo365",
-      "#세계훈끼의날",
-      "#GunshotSeriesEP3",
-      "Pearl Harbor",
-      "OUR LOVE ORBITS SUNGHOON",
-      "DEXX AT THE MALL HAPPINESS HQ",
-      "グラブル",
-      "不正アクセス",
-      "JEOLEE SEVEN BILLION VIEWS",
-      "キスシーン",
-      "차단할 확률",
-      "愛菜ちゃん"
-    ],
-    "ai_trends": [
-      {
-        "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-        "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
-      },
-      {
-        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-        "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-        "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-      },
-      {
-        "title": "Cohere updates its open-source transcription model, launches a nano version",
-        "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
-        "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
       }
     ]
   }
