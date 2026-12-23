@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-23",
+    "timestamp": "11:44 AM",
+    "general_trends": [
+      "#SASUKE2026",
+      "ボルトマン",
+      "#シャニマス生配信",
+      "日置さん",
+      "Clint Eastwood",
+      "#เติมกําลังใจเต็มถังให้แซนต้า",
+      "#だいたい研究所",
+      "#プロセカ放送局",
+      "クリスマスイブ",
+      "ドームツアー",
+      "フィッシュボーン",
+      "琉青くん",
+      "名古屋大賞典",
+      "だいちゃん",
+      "JEO GREATEST GIFT"
+    ],
+    "ai_trends": [
+      {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      },
+      {
+        "title": "AI agents are asking questions about their consciousness",
+        "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+      },
+      {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "timestamp": "11:57 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
         "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
         "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "timestamp": "3:47 PM",
-    "general_trends": [
-      "#سلام_يا_ادنوك",
-      "#恋とき",
-      "#いろはの恋は時代をかける",
-      "CLANNAD",
-      "JEOLEE XMAS BALLPOSAL",
-      "#超巡アニメ",
-      "梨木先生",
-      "阿久津先生",
-      "Angel Beats",
-      "#ماراثون_ادنوك_ابوظبي",
-      "麻枝さん",
-      "真島先生",
-      "Demokratie",
-      "左門くん",
-      "Hoseok"
-    ],
-    "ai_trends": [
-      {
-        "title": "Roblox brings its AI game creation tool Build to the US",
-        "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-        "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
-      },
-      {
-        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-        "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-        "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
-      },
-      {
-        "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-        "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on ...",
-        "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
       }
     ]
   }
