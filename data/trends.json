@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-24",
+    "timestamp": "11:50 AM",
+    "general_trends": [
+      "クリスマス",
+      "スーパームーン",
+      "サンタさん",
+      "#アイマス年末感謝祭2026",
+      "トナカイ",
+      "#ぐるナイ",
+      "#宇多田ヒカルとSixTONESのリスパ",
+      "Christmas Eve",
+      "クリぼっち",
+      "#日向坂46_ひなくりファイナル",
+      "메리크리스마스",
+      "#Eveの日",
+      "Feliz Navidad",
+      "Frohe Weihnachten",
+      "ゴリアット"
+    ],
+    "ai_trends": [
+      {
+        "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+        "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      {
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researcher...",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      },
+      {
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "timestamp": "11:44 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
         "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
         "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "timestamp": "6:15 PM",
-    "general_trends": [
-      "#รักแห่งสยามTheMusicalGALA",
-      "#乃木坂46ANN",
-      "#FonHIRSIZıParamızıVersin",
-      "LOVE OF SIAM PREMIERE NIGHT",
-      "Toluca",
-      "Sonic 4",
-      "#TiapMalamDiskon99Persen",
-      "#魔法騎士レイアース",
-      "Hujan Hadiah di TikTok Shop",
-      "JEOLEE A FAIRYTALE BALL",
-      "شهر رجب",
-      "名探偵津田",
-      "Helinho",
-      "Real Madrid",
-      "꼬들 1804"
-    ],
-    "ai_trends": [
-      {
-        "title": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to Messenger",
-        "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-      },
-      {
-        "title": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US",
-        "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-        "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
-      },
-      {
-        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-        "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
       }
     ]
   }
