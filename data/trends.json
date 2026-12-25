@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-25",
+    "timestamp": "11:43 AM",
+    "general_trends": [
+      "タモリさん",
+      "Merry Christmas",
+      "仕事納め",
+      "#東京ドームからカリスマタイム",
+      "クリスマックス",
+      "#ミュージックステーション",
+      "buon natale",
+      "いきものがかり",
+      "明菜ちゃん",
+      "#HarryPotter",
+      "#SFxJimmySeaAvocean",
+      "#Turn_up_JO1",
+      "JSCEAN FAM DOOMSDAY",
+      "マツケンサンバ",
+      "司会卒業"
+    ],
+    "ai_trends": [
+      {
+        "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      },
+      {
+        "title": "Why tech made us feel insane this year",
+        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+      },
+      {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "timestamp": "11:50 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
         "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most so...",
         "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "timestamp": "8:00 PM",
-    "general_trends": [
-      "#FoolInLoveEP19",
-      "Rubio",
-      "#EsnafıDeğilFaiziSilin",
-      "I Don&#x27;t Get It",
-      "#好きシチュまとメーカー",
-      "Eamonn Holmes",
-      "#JO1結成7周年おめでとう",
-      "#HAPPYJO1DAY",
-      "Derechos Humanos",
-      "the game awards",
-      "ELVISH X GODLIKE",
-      "Sam Johnstone",
-      "ランダムチャット",
-      "Netanyahu",
-      "MAIN CHARACTER SCOUT OP"
-    ],
-    "ai_trends": [
-      {
-        "title": "Gemini in Chrome can now automatically apply saved AI skills",
-        "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-      },
-      {
-        "title": "Instinct brings its AI agent to Google Messages with RCS support",
-        "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-      },
-      {
-        "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-        "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-        "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
       }
     ]
   }
