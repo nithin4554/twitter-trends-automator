@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-26",
+    "timestamp": "11:12 AM",
+    "general_trends": [
+      "#セブンならPayPay",
+      "ドームツアー",
+      "Boxing Day",
+      "#IWillAlwaysSaveYouEP2",
+      "M!LK5",
+      "有馬記念",
+      "#SFxPerthDomiia",
+      "PERTH DOMIIA DOOMSDAY AT SF",
+      "SPREAD LOVE WITH JEOLEE",
+      "#イオンカード",
+      "#山田涼介ANNP",
+      "GEHLEE FAIR SCREENTIME",
+      "サメカツ",
+      "ルメール",
+      "百音ちゃん"
+    ],
+    "ai_trends": [
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligenc...",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      },
+      {
+        "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      },
+      {
+        "title": "Why tech made us feel insane this year",
+        "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "timestamp": "11:43 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
         "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
         "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "timestamp": "9:14 PM",
-    "general_trends": [
-      "#الاتحاد_الاهلي",
-      "Astra",
-      "الهلال",
-      "punch",
-      "#Sanremo77",
-      "#TaşacakBuDeniz",
-      "انزاغي",
-      "#Sanremo2027",
-      "#روتانا_سبورت_مع_وليد",
-      "MF DOOM",
-      "Gotye",
-      "فارس عابدي",
-      "ميندي",
-      "Pooja",
-      "Doechii"
-    ],
-    "ai_trends": [
-      {
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-      },
-      {
-        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-        "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-      },
-      {
-        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-        "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most so...",
-        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
       }
     ]
   }
