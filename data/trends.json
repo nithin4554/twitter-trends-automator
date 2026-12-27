@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-27",
+    "timestamp": "11:21 AM",
+    "general_trends": [
+      "有馬記念",
+      "デカキン",
+      "バステール",
+      "#NIKKE新年2027",
+      "クロワデュノール",
+      "ドロシー",
+      "東京大賞典",
+      "うたちゃん",
+      "GEHLEEful MOTHERS LOVE",
+      "#CloserMVHits15M",
+      "Frank Ocean",
+      "#JEOLEETenBillionViews",
+      "#VakitFonzedeyeOdemeVakti",
+      "#イッテQ",
+      "レガレイラ"
+    ],
+    "ai_trends": [
+      {
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypt...",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      },
+      {
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligenc...",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "timestamp": "11:12 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Google may have paused its work with data labeling startup Mercor",
         "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
         "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-12",
-    "timestamp": "7:57 PM",
-    "general_trends": [
-      "Welbeck",
-      "#النصر_الشباب",
-      "Chelsea",
-      "Rogers",
-      "#MCICHE",
-      "Emegha",
-      "كوستا",
-      "البليهي",
-      "Elliot Anderson",
-      "#EYPvGS",
-      "رونالدو",
-      "الشمراني",
-      "جواو",
-      "الحكم المحلي",
-      "Fermín"
-    ],
-    "ai_trends": [
-      {
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensur...",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-      },
-      {
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-      },
-      {
-        "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
-        "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
       }
     ]
   }
