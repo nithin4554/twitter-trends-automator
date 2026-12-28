@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-28",
+    "timestamp": "1:34 PM",
+    "general_trends": [
+      "#今年イチバン聴いた歌",
+      "Cuba",
+      "#timeleszとララララ",
+      "#年末年始はモンストポイントミッション",
+      "仕事納め",
+      "#サーティーン超談義祭",
+      "ザユウノメイ",
+      "#MILK爆裂の年末スタート",
+      "キューバ",
+      "Estados Unidos",
+      "MIU DAWN OF SOENGSANG GALA",
+      "La Habana",
+      "トランプ",
+      "havana",
+      "AAS COUNTDOWN ICONSIAM"
+    ],
+    "ai_trends": [
+      {
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      },
+      {
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      {
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "timestamp": "11:21 AM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Apple says Siri Recap and Live Rewind won&#8217;t ship with its latest software update",
         "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
         "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "timestamp": "7:22 PM",
-    "general_trends": [
-      "#FBvTS",
-      "Fenerbahçe",
-      "Lee Majors",
-      "Greenwood",
-      "#FoolInLoveFinalEP",
-      "Vedat",
-      "LOVE YOU MORE THAN THING",
-      "Trabzon",
-      "zay flowers",
-      "Nicolas Jackson",
-      "Kante",
-      "Jamo",
-      "Penalti",
-      "Alysson",
-      "Skriniar"
-    ],
-    "ai_trends": [
-      {
-        "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
-        "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
-      },
-      {
-        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-        "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-      },
-      {
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
       }
     ]
   }
