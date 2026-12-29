@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-29",
+    "timestamp": "12:56 PM",
+    "general_trends": [
+      "#DMDBABYxICONSIAM2027",
+      "エンドゲーム",
+      "#バナナサンド",
+      "#エンドフィールド2ꓸ0特番",
+      "スタジアム",
+      "#ドパガキ検定2026",
+      "ワルファリン",
+      "#県民スター栄誉賞",
+      "JASPER FLAREY AVENGERS",
+      "OHAE COUNTDOWN ICONSIAM",
+      "アメリカのケツ",
+      "フォーエバーヤング",
+      "JEOLEE TUES EACH OTHER",
+      "BEN10",
+      "PHUWIN MOMENT WITH SAMSUNG"
+    ],
+    "ai_trends": [
+      {
+        "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      },
+      {
+        "title": "Can a word-guessing game keep AI under control?",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "timestamp": "1:34 PM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
         "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
         "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "timestamp": "9:24 PM",
-    "general_trends": [
-      "Recep Tayyip Erdoğan",
-      "Skydive",
-      "Hull",
-      "#GFKvBJK",
-      "#HIRSIZsoyduKamuSustu",
-      "Kinsky",
-      "#تحدي_1_بالميه",
-      "Rıdvan",
-      "Kudüs",
-      "PUBG Mobile",
-      "Tottenham",
-      "#UzakŞehir",
-      "#HULTOT",
-      "MaviElma ÖzürDile",
-      "Tosin"
-    ],
-    "ai_trends": [
-      {
-        "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-        "summary": "Perplexity's pivot to enterprise AI is working.",
-        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-      },
-      {
-        "title": "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
-        "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-      },
-      {
-        "title": "Apple says Siri Recap and Live Rewind won&#8217;t ship with its latest software update",
-        "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
       }
     ]
   }
