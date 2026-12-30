@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-30",
+    "timestamp": "12:08 PM",
+    "general_trends": [
+      "#日本レコード大賞",
+      "EBiDAN",
+      "#レコ大",
+      "#Ni特別国際音楽賞",
+      "#Ni_3XL",
+      "#みんなに感謝の好きすぎて滅",
+      "安住さん",
+      "Yes!東京",
+      "TFO COUNTDOWN ICONSIAM",
+      "M!LK",
+      "最優秀新人賞",
+      "運動神経",
+      "スピッツ",
+      "ガチ夢中",
+      "きゅーす"
+    ],
+    "ai_trends": [
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      },
+      {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+      },
+      {
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "timestamp": "12:56 PM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
         "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ abil...",
         "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "timestamp": "3:33 PM",
-    "general_trends": [
-      "#ポリティカルパン",
-      "名探偵津田",
-      "#水曜日のダウンタウン",
-      "#AぇヤンタンMBS水曜祭",
-      "ニッポニア",
-      "#櫻坂46_BACKSLIVE_DAY2",
-      "#myBESTpixiv2026",
-      "BAWAL NOISY WED JEOLEE",
-      "Recep Tayyip Erdoğan",
-      "NATHLEE FUDGEE GENG",
-      "Watch Sa News YtChannel",
-      "薫ちゃん",
-      "神戸くん",
-      "右京さん",
-      "夏目さん"
-    ],
-    "ai_trends": [
-      {
-        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-        "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
-      },
-      {
-        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "summary": "Muse app will be available only on iOS in India at launch",
-        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
-      },
-      {
-        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-        "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
       }
     ]
   }
