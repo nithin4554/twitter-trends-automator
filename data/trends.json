@@ -1,5 +1,43 @@
 [
   {
+    "date": "2027-01-02",
+    "timestamp": "11:41 AM",
+    "general_trends": [
+      "#それスノ",
+      "Iran",
+      "#映画蓮ノ空",
+      "#アメリカ横断ウルトラクイズ",
+      "#امن_الخليج_واحد",
+      "#ホロアソビ大全最強最弱王",
+      "ايران",
+      "ジェシー",
+      "綾瀬はるか",
+      "israel",
+      "大声クイズ",
+      "CUPIDS LOVE JEY AND GEHL",
+      "人ランキング",
+      "امريكا",
+      "不死身の最年長"
+    ],
+    "ai_trends": [
+      {
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for ...",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+      },
+      {
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      {
+        "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "timestamp": "1:04 PM",
     "general_trends": [
@@ -490,44 +528,6 @@
         "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
         "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
         "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "timestamp": "10:14 AM",
-    "general_trends": [
-      "#乃木坂大感謝祭2026",
-      "#にじきみ_Iris",
-      "#名字当てます",
-      "あなたの名字",
-      "#あなたの身長を当てます",
-      "#IWillAlwaysSaveYouEP1",
-      "ヒロアカ映画",
-      "JUNIORMARK STILL SUNNYMOON",
-      "ジャンフェス",
-      "Naruto",
-      "PHUWIN WITH ISUZU",
-      "ボイスドラマ",
-      "ブルアカらいぶ",
-      "HONG KONG LOVES LENAMIU",
-      "まほステ"
-    ],
-    "ai_trends": [
-      {
-        "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-      },
-      {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-      },
-      {
-        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI m...",
-        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
       }
     ]
   }
